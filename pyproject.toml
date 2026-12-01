@@ -1,0 +1,10 @@
+[project]
+name = "24b11ai196-driveready-opc-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+]
