@@ -26,6 +26,4 @@ Set `GROQ_API_KEY` in the root `.env` file before running.
 
 ## Output
 
-```text
-<!-- fill after completing and running task.py -->
-```
+The script prints each question, the model's response, and the token usage returned by Groq. The response and token counts depend on the live model call.

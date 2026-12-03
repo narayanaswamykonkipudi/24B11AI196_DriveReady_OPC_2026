@@ -42,6 +42,14 @@ Directory | Topic | Main concepts
 
 [Day-06](Day-06) | Workflows | LangGraph nodes, routing and state
 
+[Day-07](Day-07) | Owner approval | Human approval interrupt and checkpoint resume
+
+[Day-08](Day-08) | Supervisor team | Role hand-offs, bounded routing and owner approval
+
+[Day-09](Day-09) | Inbox and storage | Read-only Gmail intake, approval and Supabase
+
+Each day folder includes its `task.py` exercise and a README with setup and usage details.
+
 ## Technology stack
 
 - Python 3.14
@@ -53,6 +61,7 @@ Directory | Topic | Main concepts
 - ChromaDB
 - LangGraph
 - `python-dotenv`
+- Gmail IMAP (`imaplib`)
 
 ## Getting started
 
@@ -93,11 +102,20 @@ python Day-03/task.py
 python Day-04/task.py
 python Day-05/task.py
 python Day-06/task.py
+python Day-07/task.py
+python Day-08/task.py
+python Day-09/task.py
 ```
 
 ## Supabase setup
 
-The Day 4–6 saved-record workflows can use a Supabase table.
+The Day 4–9 saved-record workflows can use a Supabase table.
+
+Day 7 pauses for owner approval before saving. It requires `GROQ_API_KEY`; Supabase is optional and uses the local fallback when not configured.
+
+Day 8 routes messages through a supervisor and focused roles, and uses the Day 7 approval workflow before saving.
+
+Day 9 additionally requires Gmail IMAP settings in `.env`. It reads unread emails in read-only mode and does not change mailbox state.
 
 A HackTrack record uses fields similar to:
 
@@ -115,6 +133,7 @@ The table should enforce uniqueness on `hackathon + team`.
 - Use separate terminal sessions or `thread_id` values to test isolated conversations.
 - Run a prompt test after changing system instructions.
 - The scripts have fallback behavior when optional packages or environment variables are missing.
+- Day 9 uses Gmail IMAP in read-only mode; the unread messages remain unread after processing.
 
 ## Author
 
@@ -122,6 +141,4 @@ The table should enforce uniqueness on `hackathon + team`.
 
 ## Output
 
-```text
-<!-- fill after running uv sync and the complete exercise suite -->
-```
+Model replies, token usage, database confirmations and inbox counts depend on your credentials and input data. Run the individual day scripts to see their output.
