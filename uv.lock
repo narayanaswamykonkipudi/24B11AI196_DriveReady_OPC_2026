@@ -322,6 +322,7 @@ name = "hacktrack"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "groq" },
     { name = "langchain-core" },
     { name = "langchain-groq" },
     { name = "langgraph" },
@@ -332,6 +333,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "groq" },
     { name = "langchain-core" },
     { name = "langchain-groq" },
     { name = "langgraph" },

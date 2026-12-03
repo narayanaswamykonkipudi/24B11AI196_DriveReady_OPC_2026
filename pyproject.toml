@@ -6,6 +6,7 @@ dependencies = [
     "langchain-core",
     "langchain-groq",
     "langgraph",
+    "groq",
     "pydantic",
     "python-dotenv",
     "supabase",
